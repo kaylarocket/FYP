@@ -1,5 +1,6 @@
 {
-    "dart.flutterSdkPath": "C:\\flutter",
+    "dart.flutterSdkPath": "/Users/kaylashfy/Desktop/FYP/flutter",
+    "dart.sdkPath": "/Users/kaylashfy/Desktop/FYP/flutter/bin/cache/dart-sdk",
     "java.configuration.updateBuildConfiguration": "interactive",
     "java.compile.nullAnalysis.mode": "automatic"
 }
